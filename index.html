@@ -15,22 +15,38 @@
 
 
   <!-- Navbar -->
-  <div class="navbar">
+  <header class="navbar">
+  <div class="nav-container">
+    
+    <!-- Logo -->
     <div class="logo">
-        <img src="https://tse1.mm.bing.net/th/id/OIP.6boiPdRvzhNWyMRTWZL47QHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
-        <b>Kiranya Homestay</b>
+      <img src="https://img.freepik.com/premium-vector/farm-house-logo-design-business-use_1316704-15440.jpg?w=2000" alt="Kiranya Homestay">
+      <div class="logo-text">
+        <h2>Kiranya</h2>
+        <span>Homestay</span>
+      </div>
     </div>
 
-   <ul class="nav-links">
-    <li><a href="#home" class="nav-link">Home</a></li>
-    <li><a href="#about" class="nav-link">About</a></li>
-    <li><a href="#services" class="nav-link">Amenities</a></li>
-    <li><a href="#gallery" class="nav-link">Gallery</a></li>
-    <li><a href="#places" class="nav-link">Nearby Places</a></li>
-    <li><a href="#contact" class="nav-link">Contact</a></li>
-</ul>
-    <button class="book-btn">Book Now</button>
-</div>
+    <!-- Hamburger -->
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links" id="nav-links">
+      
+                 <li><a href="#home">Home</a></li>               
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Amenities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#places">Nearby Places</a></li>
+                <li><a href="#contact">Contact</a></li>
+            
+      <li><a href="booking.html" class="book-btn">Book Now</a></li>
+    </ul>
+
+  </div>
+</header>
 
 
   <!-- Hero Slider -->
@@ -472,6 +488,12 @@ setInterval(showSlide, 3000);
 
  
 <script>
+  const toggle = document.getElementById("menu-toggle");
+  const navLinks = document.getElementById("nav-links");
+
+  toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
 // 🔥 HERO SLIDER - AUTO ADVANCE ONLY (NO HOVER PAUSE)
 const slidesIds = ["slide-1", "slide-2", "slide-3"];
 let currentIndex = 0;
